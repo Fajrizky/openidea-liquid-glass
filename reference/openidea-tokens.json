@@ -1,0 +1,2025 @@
+{
+  "source": "l0ng-ai/openidea src/styles/tokens.css (snapshot 2026-12-23; OpenIDEA 0.1.62, plugin API 1.25.0)",
+  "groups": [
+    {
+      "title": "surfaces",
+      "scheme": false,
+      "tokens": [
+        {
+          "name": "--bg-app",
+          "dark": "#191a1c",
+          "light": "#ffffff"
+        },
+        {
+          "name": "--bg-elev",
+          "dark": "#212326",
+          "light": "#f7f8f9"
+        },
+        {
+          "name": "--bg-popup",
+          "dark": "#26282c",
+          "light": "#ffffff"
+        },
+        {
+          "name": "--bg-floating-toolbar",
+          "dark": "#33353b",
+          "light": "#ffffff"
+        },
+        {
+          "name": "--bg-hover",
+          "dark": "#2e2f30",
+          "light": "#ededed"
+        },
+        {
+          "name": "--bg-selected",
+          "dark": "#2a4371",
+          "light": "#d0dffe"
+        },
+        {
+          "name": "--bg-selected-strong",
+          "dark": "#2e4d89",
+          "light": "#bdd3ff"
+        },
+        {
+          "name": "--bg-current-line",
+          "dark": "#1f2024",
+          "light": "#f5f8fe"
+        },
+        {
+          "name": "--bg-grid-row-hover",
+          "dark": "#464a4d",
+          "light": "#edf5fc"
+        },
+        {
+          "name": "--bg-injected-fragment",
+          "dark": "#332c29",
+          "light": "#edfced"
+        },
+        {
+          "name": "--bg-debug-line",
+          "dark": "#2a5091",
+          "light": "#d4e2ff"
+        },
+        {
+          "name": "--bg-backdrop",
+          "dark": "#26282c",
+          "light": "#e9eaee"
+        },
+        {
+          "name": "--bg-input",
+          "dark": "#191a1c",
+          "light": "#ffffff"
+        }
+      ]
+    },
+    {
+      "title": "lines",
+      "scheme": false,
+      "tokens": [
+        {
+          "name": "--border",
+          "dark": "#26282c",
+          "light": "#e9eaee"
+        },
+        {
+          "name": "--border-popup",
+          "dark": "#33353b",
+          "light": "#d1d3d9"
+        },
+        {
+          "name": "--border-strong",
+          "dark": "#40434a",
+          "light": "#d1d3d9"
+        },
+        {
+          "name": "--border-window",
+          "dark": "#40434a",
+          "light": "#d1d3d9"
+        },
+        {
+          "name": "--border-island",
+          "dark": "transparent",
+          "light": "transparent"
+        },
+        {
+          "name": "--control-off",
+          "dark": "#5f6269",
+          "light": "#c3c5cb"
+        }
+      ]
+    },
+    {
+      "title": "text",
+      "scheme": false,
+      "tokens": [
+        {
+          "name": "--fg-strong",
+          "dark": "#dfe1e5",
+          "light": "#000000"
+        },
+        {
+          "name": "--fg-emphasis",
+          "dark": "#d1d3d9",
+          "light": "#000000"
+        },
+        {
+          "name": "--fg",
+          "dark": "#d1d3d9",
+          "light": "#000000"
+        },
+        {
+          "name": "--fg-secondary",
+          "dark": "#9fa2a8",
+          "light": "#5f6269"
+        },
+        {
+          "name": "--fg-muted",
+          "dark": "#8c8f95",
+          "light": "#6c707e"
+        },
+        {
+          "name": "--fg-subtle",
+          "dark": "#73767c",
+          "light": "#73767c"
+        },
+        {
+          "name": "--fg-faint",
+          "dark": "#5f6269",
+          "light": "#9fa2a8"
+        },
+        {
+          "name": "--fg-gutter",
+          "dark": "#4b5059",
+          "light": "#aeb3c2"
+        },
+        {
+          "name": "--fg-icon",
+          "dark": "#ced0d6",
+          "light": "#6c707e"
+        }
+      ]
+    },
+    {
+      "title": "accent",
+      "scheme": false,
+      "tokens": [
+        {
+          "name": "--accent",
+          "dark": "#3871e1",
+          "light": "#3871e1"
+        },
+        {
+          "name": "--link",
+          "dark": "#71a1fe",
+          "light": "#2f5eb9"
+        },
+        {
+          "name": "--link-hover",
+          "dark": "#92b7ff",
+          "light": "#2e4d89"
+        }
+      ]
+    },
+    {
+      "title": "charts",
+      "scheme": false,
+      "tokens": [
+        {
+          "name": "--chart-series",
+          "dark": "#e07a7c",
+          "light": "#d9686a"
+        },
+        {
+          "name": "--chart-series-secondary",
+          "dark": "#d59637",
+          "light": "#b55e12"
+        }
+      ]
+    },
+    {
+      "title": "table heatmap",
+      "scheme": false,
+      "tokens": [
+        {
+          "name": "--db-heatmap-low",
+          "dark": "#57965c70",
+          "light": "#36965099"
+        },
+        {
+          "name": "--db-heatmap-high",
+          "dark": "#bd575770",
+          "light": "#e46c7899"
+        }
+      ]
+    },
+    {
+      "title": "status",
+      "scheme": false,
+      "tokens": [
+        {
+          "name": "--danger",
+          "dark": "#f57e84",
+          "light": "#c54e58"
+        },
+        {
+          "name": "--warning",
+          "dark": "#d59637",
+          "light": "#a56906"
+        },
+        {
+          "name": "--success",
+          "dark": "#6db083",
+          "light": "#338555"
+        },
+        {
+          "name": "--db-connected",
+          "dark": "#2fe02f",
+          "light": "#00ff00"
+        },
+        {
+          "name": "--db-connected-ring",
+          "dark": "#1d6b1d",
+          "light": "#5b995b"
+        },
+        {
+          "name": "--info",
+          "dark": "#548af7",
+          "light": "#3871e1"
+        }
+      ]
+    },
+    {
+      "title": "vcs",
+      "scheme": false,
+      "tokens": [
+        {
+          "name": "--vcs-modified",
+          "dark": "#70aeff",
+          "light": "#0033b3"
+        },
+        {
+          "name": "--vcs-added",
+          "dark": "#73bd79",
+          "light": "#067d17"
+        },
+        {
+          "name": "--vcs-log-ref-remote",
+          "dark": "#b78cf2",
+          "light": "#8250c4"
+        },
+        {
+          "name": "--vcs-deleted",
+          "dark": "#6f737a",
+          "light": "#6c707e"
+        },
+        {
+          "name": "--vcs-untracked",
+          "dark": "#e88f89",
+          "light": "#b23247"
+        },
+        {
+          "name": "--vcs-ignored",
+          "dark": "#d69a6b",
+          "light": "#8c4f00"
+        },
+        {
+          "name": "--vcs-conflict",
+          "dark": "#de6a66",
+          "light": "#de1b2e"
+        },
+        {
+          "name": "--gutter-modified",
+          "dark": "#375fad",
+          "light": "#88adf7"
+        },
+        {
+          "name": "--gutter-added",
+          "dark": "#549159",
+          "light": "#7fc784"
+        },
+        {
+          "name": "--gutter-deleted",
+          "dark": "#868a91",
+          "light": "#767a8a"
+        },
+        {
+          "name": "--diff-modified",
+          "dark": "#385570",
+          "light": "#c2d8f2"
+        },
+        {
+          "name": "--diff-inserted",
+          "dark": "#294436",
+          "light": "#bee6be"
+        },
+        {
+          "name": "--diff-deleted",
+          "dark": "#484a4a",
+          "light": "#d6d6d6"
+        },
+        {
+          "name": "--diff-conflict",
+          "dark": "#45302b",
+          "light": "#ffd5cc"
+        },
+        {
+          "name": "--diff-modified-stripe",
+          "dark": "#43698d",
+          "light": "#b6d2f2"
+        },
+        {
+          "name": "--diff-inserted-stripe",
+          "dark": "#447152",
+          "light": "#aadeaa"
+        },
+        {
+          "name": "--diff-deleted-stripe",
+          "dark": "#656e76",
+          "light": "#c8c8c8"
+        },
+        {
+          "name": "--diff-conflict-stripe",
+          "dark": "#8f5247",
+          "light": "#ffc8bd"
+        },
+        {
+          "name": "--diff-separator-wave",
+          "dark": "var(--fg-subtle)",
+          "light": "var(--fg-subtle)"
+        },
+        {
+          "name": "--bg-log-current-branch",
+          "dark": "color-mix(in srgb, var(--accent) 8%, var(--bg-app))",
+          "light": "color-mix(in srgb, var(--accent) 8%, var(--bg-app))"
+        }
+      ]
+    },
+    {
+      "title": "Repository colours",
+      "scheme": false,
+      "tokens": [
+        {
+          "name": "--repo-color-1",
+          "dark": "#865762",
+          "light": "#ff6285"
+        },
+        {
+          "name": "--repo-color-2",
+          "dark": "#436946",
+          "light": "#89c398"
+        },
+        {
+          "name": "--repo-color-3",
+          "dark": "#5b53af",
+          "light": "#6d5ff3"
+        },
+        {
+          "name": "--repo-color-4",
+          "dark": "#825845",
+          "light": "#f2b181"
+        },
+        {
+          "name": "--repo-color-5",
+          "dark": "#389895",
+          "light": "#32e0d9"
+        },
+        {
+          "name": "--repo-color-6",
+          "dark": "#826a41",
+          "light": "#fed277"
+        },
+        {
+          "name": "--repo-color-7",
+          "dark": "#88458a",
+          "light": "#f95cff"
+        },
+        {
+          "name": "--repo-color-8",
+          "dark": "#947259",
+          "light": "#be906d"
+        },
+        {
+          "name": "--repo-color-9",
+          "dark": "#178e63",
+          "light": "#4ff2b7"
+        },
+        {
+          "name": "--repo-color-10",
+          "dark": "#583d7a",
+          "light": "#a177f4"
+        },
+        {
+          "name": "--repo-color-11",
+          "dark": "#227985",
+          "light": "#3fb3b8"
+        },
+        {
+          "name": "--repo-color-12",
+          "dark": "#875887",
+          "light": "#b979b9"
+        },
+        {
+          "name": "--repo-color-13",
+          "dark": "#8c7b58",
+          "light": "#ecca88"
+        },
+        {
+          "name": "--repo-color-14",
+          "dark": "#5a5d6b",
+          "light": "#c9ccd6"
+        }
+      ]
+    },
+    {
+      "title": "syntax",
+      "scheme": true,
+      "tokens": [
+        {
+          "name": "--syn-keyword",
+          "dark": "#cf8e6d",
+          "light": "#0033b3"
+        },
+        {
+          "name": "--syn-string",
+          "dark": "#6aab73",
+          "light": "#067d17"
+        },
+        {
+          "name": "--syn-type",
+          "dark": "#bcbec4",
+          "light": "#000000"
+        },
+        {
+          "name": "--syn-function",
+          "dark": "#56a8f5",
+          "light": "#00627a"
+        },
+        {
+          "name": "--syn-function-call",
+          "dark": "#bcbec4",
+          "light": "#080808"
+        },
+        {
+          "name": "--syn-shell-command",
+          "dark": "#c57633",
+          "light": "#0073bf"
+        },
+        {
+          "name": "--syn-comment",
+          "dark": "#7a7e85",
+          "light": "#8c8c8c"
+        },
+        {
+          "name": "--syn-comment-style",
+          "dark": "normal",
+          "light": "italic"
+        },
+        {
+          "name": "--syn-doc-comment",
+          "dark": "#5f826b",
+          "light": "#8c8c8c"
+        },
+        {
+          "name": "--syn-doc-comment-tag",
+          "dark": "#67a37c",
+          "light": "#8c8c8c"
+        },
+        {
+          "name": "--syn-doc-comment-tag-effect",
+          "dark": "none",
+          "light": "underline #999999"
+        },
+        {
+          "name": "--syn-doc-comment-tag-value",
+          "dark": "#abadb3",
+          "light": "#3d3d3d"
+        },
+        {
+          "name": "--syn-doc-markup",
+          "dark": "#68a67e",
+          "light": "#8c8c8c"
+        },
+        {
+          "name": "--syn-doc-markup-bg",
+          "dark": "transparent",
+          "light": "#e2ffe2"
+        },
+        {
+          "name": "--syn-docstring",
+          "dark": "#5f826b",
+          "light": "#067d17"
+        },
+        {
+          "name": "--syn-annotation",
+          "dark": "#b3ae60",
+          "light": "#9e880d"
+        },
+        {
+          "name": "--syn-decorator",
+          "dark": "#b3ae60",
+          "light": "#9e880d"
+        },
+        {
+          "name": "--syn-number",
+          "dark": "#2aacb8",
+          "light": "#1750eb"
+        },
+        {
+          "name": "--syn-punct",
+          "dark": "#bcbec4",
+          "light": "#080808"
+        },
+        {
+          "name": "--syn-variable",
+          "dark": "#bcbec4",
+          "light": "#080808"
+        },
+        {
+          "name": "--syn-global",
+          "dark": "var(--syn-variable)",
+          "light": "var(--syn-variable)"
+        },
+        {
+          "name": "--syn-namespace",
+          "dark": "var(--fg-editor)",
+          "light": "var(--fg-editor)"
+        },
+        {
+          "name": "--syn-go-package",
+          "dark": "#a9bb75",
+          "light": "#526a25"
+        },
+        {
+          "name": "--syn-go-type",
+          "dark": "#6bb7c8",
+          "light": "#007083"
+        },
+        {
+          "name": "--syn-go-call",
+          "dark": "#bda77a",
+          "light": "#7d5d26"
+        },
+        {
+          "name": "--syn-param",
+          "dark": "#bcbec4",
+          "light": "#080808"
+        },
+        {
+          "name": "--syn-property",
+          "dark": "#c77dbb",
+          "light": "#871094"
+        },
+        {
+          "name": "--syn-constant",
+          "dark": "#c77dbb",
+          "light": "#871094"
+        },
+        {
+          "name": "--syn-python-local-variable",
+          "dark": "var(--syn-variable)",
+          "light": "var(--syn-variable)"
+        },
+        {
+          "name": "--syn-python-global-variable",
+          "dark": "var(--syn-global)",
+          "light": "var(--syn-global)"
+        },
+        {
+          "name": "--syn-python-instance-attribute",
+          "dark": "var(--syn-variable)",
+          "light": "var(--syn-variable)"
+        },
+        {
+          "name": "--syn-python-class-attribute",
+          "dark": "var(--syn-property)",
+          "light": "var(--syn-property)"
+        },
+        {
+          "name": "--syn-python-constant",
+          "dark": "var(--syn-constant)",
+          "light": "var(--syn-constant)"
+        },
+        {
+          "name": "--syn-python-property",
+          "dark": "var(--syn-property)",
+          "light": "var(--syn-property)"
+        },
+        {
+          "name": "--syn-python-type-parameter",
+          "dark": "var(--syn-type)",
+          "light": "var(--syn-type)"
+        },
+        {
+          "name": "--syn-java-type-parameter",
+          "dark": "#16baac",
+          "light": "#007e8a"
+        },
+        {
+          "name": "--syn-scala-class",
+          "dark": "var(--syn-type)",
+          "light": "var(--syn-type)"
+        },
+        {
+          "name": "--syn-scala-trait",
+          "dark": "var(--syn-type)",
+          "light": "var(--syn-type)"
+        },
+        {
+          "name": "--syn-scala-object",
+          "dark": "var(--syn-type)",
+          "light": "var(--syn-type)"
+        },
+        {
+          "name": "--syn-scala-enum",
+          "dark": "var(--syn-type)",
+          "light": "var(--syn-type)"
+        },
+        {
+          "name": "--syn-scala-enum-entry",
+          "dark": "var(--syn-constant)",
+          "light": "var(--syn-constant)"
+        },
+        {
+          "name": "--syn-scala-type-alias",
+          "dark": "var(--syn-type)",
+          "light": "var(--syn-type)"
+        },
+        {
+          "name": "--syn-scala-type-parameter",
+          "dark": "var(--syn-java-type-parameter)",
+          "light": "var(--syn-java-type-parameter)"
+        },
+        {
+          "name": "--syn-scala-val",
+          "dark": "var(--syn-property)",
+          "light": "var(--syn-property)"
+        },
+        {
+          "name": "--syn-scala-var",
+          "dark": "var(--syn-property)",
+          "light": "var(--syn-property)"
+        },
+        {
+          "name": "--syn-scala-local-variable",
+          "dark": "var(--syn-variable)",
+          "light": "var(--syn-variable)"
+        },
+        {
+          "name": "--syn-scala-pattern-variable",
+          "dark": "var(--syn-variable)",
+          "light": "var(--syn-variable)"
+        },
+        {
+          "name": "--syn-scala-implicit-parameter",
+          "dark": "var(--syn-param)",
+          "light": "var(--syn-param)"
+        },
+        {
+          "name": "--syn-scala-doc-comment-tag",
+          "dark": "var(--syn-doc-comment-tag)",
+          "light": "var(--syn-doc-comment-tag)"
+        },
+        {
+          "name": "--syn-python-parentheses",
+          "dark": "var(--syn-punct)",
+          "light": "var(--syn-punct)"
+        },
+        {
+          "name": "--syn-python-brackets",
+          "dark": "var(--syn-punct)",
+          "light": "var(--syn-punct)"
+        },
+        {
+          "name": "--syn-python-braces",
+          "dark": "var(--syn-punct)",
+          "light": "var(--syn-punct)"
+        },
+        {
+          "name": "--syn-python-nested-function",
+          "dark": "var(--syn-function)",
+          "light": "var(--syn-function)"
+        },
+        {
+          "name": "--syn-python-method-call",
+          "dark": "var(--syn-function-call)",
+          "light": "var(--syn-function-call)"
+        },
+        {
+          "name": "--syn-python-annotation",
+          "dark": "var(--syn-type)",
+          "light": "var(--syn-type)"
+        },
+        {
+          "name": "--syn-python-format",
+          "dark": "var(--syn-escape)",
+          "light": "var(--syn-escape)"
+        },
+        {
+          "name": "--syn-python-builtin",
+          "dark": "var(--syn-builtin)",
+          "light": "var(--syn-builtin)"
+        },
+        {
+          "name": "--syn-python-predefined-definition",
+          "dark": "var(--syn-predefined)",
+          "light": "var(--syn-predefined)"
+        },
+        {
+          "name": "--syn-python-predefined-usage",
+          "dark": "var(--syn-predefined)",
+          "light": "var(--syn-predefined)"
+        },
+        {
+          "name": "--syn-python-fstring",
+          "dark": "#a5c261",
+          "light": "var(--syn-string)"
+        },
+        {
+          "name": "--syn-python-bytes",
+          "dark": "#a5c261",
+          "light": "var(--syn-string)"
+        },
+        {
+          "name": "--syn-python-docstring-tag",
+          "dark": "var(--syn-doc-comment-tag)",
+          "light": "var(--syn-doc-comment-tag)"
+        },
+        {
+          "name": "--syn-python-docstring-tag-effect",
+          "dark": "var(--syn-doc-comment-tag-effect)",
+          "light": "var(--syn-doc-comment-tag-effect)"
+        },
+        {
+          "name": "--syn-python-docstring-keyword",
+          "dark": "var(--syn-doc-comment-tag-value)",
+          "light": "var(--syn-doc-comment-tag-value)"
+        },
+        {
+          "name": "--syn-php-variable",
+          "dark": "var(--syn-property)",
+          "light": "var(--syn-property)"
+        },
+        {
+          "name": "--syn-php-function-call",
+          "dark": "var(--syn-function)",
+          "light": "var(--syn-function)"
+        },
+        {
+          "name": "--syn-builtin",
+          "dark": "#8888c6",
+          "light": "#000080"
+        },
+        {
+          "name": "--syn-self",
+          "dark": "#94558d",
+          "light": "#94558d"
+        },
+        {
+          "name": "--syn-keyword-arg",
+          "dark": "#aa4926",
+          "light": "#660099"
+        },
+        {
+          "name": "--syn-predefined",
+          "dark": "#b200b2",
+          "light": "#b200b2"
+        },
+        {
+          "name": "--syn-escape",
+          "dark": "#cf8e6d",
+          "light": "#0037a6"
+        },
+        {
+          "name": "--syn-regexp",
+          "dark": "#42c3d4",
+          "light": "#264eff"
+        },
+        {
+          "name": "--syn-tag",
+          "dark": "#d5b778",
+          "light": "#0033b3"
+        },
+        {
+          "name": "--syn-custom-tag",
+          "dark": "#2fbaa3",
+          "light": "#b21dbf"
+        },
+        {
+          "name": "--syn-attribute",
+          "dark": "#bcbec4",
+          "light": "#174ad4"
+        },
+        {
+          "name": "--syn-todo",
+          "dark": "#8bb33d",
+          "light": "#008dde"
+        },
+        {
+          "name": "--syn-link",
+          "dark": "#548af7",
+          "light": "#006dcc"
+        },
+        {
+          "name": "--syn-markup-heading",
+          "dark": "#cf8e6d",
+          "light": "#871094"
+        },
+        {
+          "name": "--syn-markup-code",
+          "dark": "#6aab73",
+          "light": "#067d17"
+        },
+        {
+          "name": "--syn-invalid",
+          "dark": "#f75464",
+          "light": "#f50000"
+        },
+        {
+          "name": "--syn-inline-value",
+          "dark": "#868a91",
+          "light": "#8c8c8c"
+        },
+        {
+          "name": "--syn-rainbow-1",
+          "dark": "#6fafbd",
+          "light": "#9b3b6a"
+        },
+        {
+          "name": "--syn-rainbow-2",
+          "dark": "#d79b6e",
+          "light": "#114d77"
+        },
+        {
+          "name": "--syn-rainbow-3",
+          "dark": "#9fbf6b",
+          "light": "#9c6a2c"
+        },
+        {
+          "name": "--syn-rainbow-4",
+          "dark": "#c98bc6",
+          "light": "#005910"
+        },
+        {
+          "name": "--syn-rainbow-5",
+          "dark": "#8e9cf0",
+          "light": "#bc5150"
+        },
+        {
+          "name": "--syn-bracket-1",
+          "dark": "#e8c25b",
+          "light": "#0431fa"
+        },
+        {
+          "name": "--syn-bracket-2",
+          "dark": "#d78bd6",
+          "light": "#319331"
+        },
+        {
+          "name": "--syn-bracket-3",
+          "dark": "#4ea7f0",
+          "light": "#7b3814"
+        },
+        {
+          "name": "--syn-bracket-4",
+          "dark": "#6fc28b",
+          "light": "#a3157f"
+        },
+        {
+          "name": "--syn-bracket-5",
+          "dark": "#e5906f",
+          "light": "#00737d"
+        }
+      ]
+    },
+    {
+      "title": "editor",
+      "scheme": true,
+      "tokens": [
+        {
+          "name": "--fg-editor",
+          "dark": "#bcbec4",
+          "light": "#080808"
+        },
+        {
+          "name": "--caret",
+          "dark": "#ced0d6",
+          "light": "#000000"
+        },
+        {
+          "name": "--fg-line-number",
+          "dark": "#4b5059",
+          "light": "#aeb3c2"
+        },
+        {
+          "name": "--fg-line-number-current",
+          "dark": "#a1a3ab",
+          "light": "#767a8a"
+        },
+        {
+          "name": "--border-gutter",
+          "dark": "#26282c",
+          "light": "#ebecf0"
+        },
+        {
+          "name": "--border-indent-guide",
+          "dark": "#323438",
+          "light": "#ebecf0"
+        },
+        {
+          "name": "--border-indent-guide-active",
+          "dark": "#4e5157",
+          "light": "#aeb3c2"
+        },
+        {
+          "name": "--border-right-margin",
+          "dark": "#323438",
+          "light": "#ebecf0"
+        },
+        {
+          "name": "--border-doc-comment-guide",
+          "dark": "#394d3f",
+          "light": "#e8e8e8"
+        },
+        {
+          "name": "--bg-editor-selection",
+          "dark": "#214283",
+          "light": "#a6d2ff"
+        },
+        {
+          "name": "--bg-editor-selection-inactive",
+          "dark": "#1d3460",
+          "light": "#c9e3ff"
+        },
+        {
+          "name": "--fg-editor-selection",
+          "dark": "inherit",
+          "light": "inherit"
+        },
+        {
+          "name": "--bg-text-search-result",
+          "dark": "#114957",
+          "light": "#fcd47e"
+        },
+        {
+          "name": "--bg-text-search-result-current",
+          "dark": "#165e70",
+          "light": "#f2bf57"
+        },
+        {
+          "name": "--bg-search-result",
+          "dark": "#2d543f",
+          "light": "#ccccff"
+        },
+        {
+          "name": "--bg-matched-brace",
+          "dark": "#43454a",
+          "light": "#93d9d9"
+        },
+        {
+          "name": "--matched-brace-weight",
+          "dark": "var(--fw-code-bold)",
+          "light": "inherit"
+        },
+        {
+          "name": "--bg-matched-tag",
+          "dark": "#3f4045",
+          "light": "#c9ecec"
+        },
+        {
+          "name": "--bg-fold-placeholder",
+          "dark": "#393b40",
+          "light": "#e9f5e6"
+        },
+        {
+          "name": "--fg-fold-placeholder",
+          "dark": "#868991",
+          "light": "#414d41"
+        },
+        {
+          "name": "--fg-fold-marker",
+          "dark": "#6f737a",
+          "light": "#8b8e94"
+        },
+        {
+          "name": "--fg-whitespace",
+          "dark": "#6f737a",
+          "light": "#b5b7bd"
+        },
+        {
+          "name": "--fg-unused",
+          "dark": "#6f737a",
+          "light": "#8c8c8c"
+        },
+        {
+          "name": "--wave-typo",
+          "dark": "#59a869",
+          "light": "#3d9950"
+        },
+        {
+          "name": "--fg-deprecated",
+          "dark": "#8c8f95",
+          "light": "#6c707e"
+        },
+        {
+          "name": "--bg-identifier-under-caret",
+          "dark": "#373b39",
+          "light": "#edebfc"
+        },
+        {
+          "name": "--bg-identifier-under-caret-write",
+          "dark": "#402f33",
+          "light": "#fce8f4"
+        },
+        {
+          "name": "--identifier-under-caret-stripe",
+          "dark": "#5b786a",
+          "light": "#d0a1ff"
+        },
+        {
+          "name": "--identifier-under-caret-write-stripe",
+          "dark": "#ba6387",
+          "light": "#f0a8d2"
+        },
+        {
+          "name": "--fg-identifier-under-caret",
+          "dark": "inherit",
+          "light": "inherit"
+        },
+        {
+          "name": "--fg-identifier-under-caret-write",
+          "dark": "inherit",
+          "light": "inherit"
+        },
+        {
+          "name": "--fg-inlay",
+          "dark": "#868a91",
+          "light": "#73767c"
+        },
+        {
+          "name": "--bg-inlay",
+          "dark": "#393b40",
+          "light": "#00000012"
+        },
+        {
+          "name": "--wave-error",
+          "dark": "#fa6675",
+          "light": "#f50000"
+        },
+        {
+          "name": "--wave-warning",
+          "dark": "#f2c55c",
+          "light": "#f2bf57"
+        },
+        {
+          "name": "--editor-error-decoration",
+          "dark": "underline wavy #fa6675",
+          "light": "underline wavy #f50000"
+        },
+        {
+          "name": "--editor-warning-decoration",
+          "dark": "underline wavy #f2c55c",
+          "light": "none"
+        },
+        {
+          "name": "--editor-warning-background",
+          "dark": "transparent",
+          "light": "#fcf4d4"
+        },
+        {
+          "name": "--bg-breakpoint-line",
+          "dark": "#40252b",
+          "light": "#faeae6"
+        },
+        {
+          "name": "--fg-completion-match",
+          "dark": "#538af9",
+          "light": "#2f5eb9"
+        },
+        {
+          "name": "--bg-editor-inline",
+          "dark": "#212326",
+          "light": "#f7f8f9"
+        },
+        {
+          "name": "--bg-editor-banner",
+          "dark": "#233558",
+          "light": "#f7f8ff"
+        },
+        {
+          "name": "--fg-weak-warning",
+          "dark": "#6f737a",
+          "light": "#a8adbd"
+        },
+        {
+          "name": "--fg-bulb",
+          "dark": "#f2c55c",
+          "light": "#ffaf0f"
+        }
+      ]
+    },
+    {
+      "title": "ANSI palette",
+      "scheme": true,
+      "tokens": [
+        {
+          "name": "--ansi-black",
+          "dark": "#000000",
+          "light": "#000000"
+        },
+        {
+          "name": "--ansi-red",
+          "dark": "#f0524f",
+          "light": "#e5372a"
+        },
+        {
+          "name": "--ansi-green",
+          "dark": "#5c962c",
+          "light": "#367a29"
+        },
+        {
+          "name": "--ansi-yellow",
+          "dark": "#a68a0d",
+          "light": "#ad8d2b"
+        },
+        {
+          "name": "--ansi-blue",
+          "dark": "#3993d4",
+          "light": "#3866d1"
+        },
+        {
+          "name": "--ansi-magenta",
+          "dark": "#a771bf",
+          "light": "#a33cae"
+        },
+        {
+          "name": "--ansi-cyan",
+          "dark": "#00a3a3",
+          "light": "#3c8b8d"
+        },
+        {
+          "name": "--ansi-white",
+          "dark": "#808080",
+          "light": "#8b8e94"
+        },
+        {
+          "name": "--ansi-bright-black",
+          "dark": "#595959",
+          "light": "#73767c"
+        },
+        {
+          "name": "--ansi-bright-red",
+          "dark": "#ff4050",
+          "light": "#f05046"
+        },
+        {
+          "name": "--ansi-bright-green",
+          "dark": "#4fc414",
+          "light": "#2e9b3f"
+        },
+        {
+          "name": "--ansi-bright-yellow",
+          "dark": "#e5bf00",
+          "light": "#b58e00"
+        },
+        {
+          "name": "--ansi-bright-blue",
+          "dark": "#1fb0ff",
+          "light": "#3d82f0"
+        },
+        {
+          "name": "--ansi-bright-magenta",
+          "dark": "#ed7eed",
+          "light": "#c04bcf"
+        },
+        {
+          "name": "--ansi-bright-cyan",
+          "dark": "#00e5e5",
+          "light": "#1b9ea3"
+        },
+        {
+          "name": "--ansi-bright-white",
+          "dark": "#ffffff",
+          "light": "#5f6269"
+        }
+      ]
+    },
+    {
+      "title": "terminal ANSI palette",
+      "scheme": true,
+      "tokens": [
+        {
+          "name": "--terminal-ansi-black",
+          "dark": "#000000",
+          "light": "#000000"
+        },
+        {
+          "name": "--terminal-ansi-red",
+          "dark": "#f27481",
+          "light": "#c93645"
+        },
+        {
+          "name": "--terminal-ansi-green",
+          "dark": "#6bcc62",
+          "light": "#357d1f"
+        },
+        {
+          "name": "--terminal-ansi-yellow",
+          "dark": "#e0ce70",
+          "light": "#b2a400"
+        },
+        {
+          "name": "--terminal-ansi-blue",
+          "dark": "#5594fa",
+          "light": "#225cd6"
+        },
+        {
+          "name": "--terminal-ansi-magenta",
+          "dark": "#c092fa",
+          "light": "#6e32e5"
+        },
+        {
+          "name": "--terminal-ansi-cyan",
+          "dark": "#47ccbd",
+          "light": "#007a80"
+        },
+        {
+          "name": "--terminal-ansi-white",
+          "dark": "#ced0d6",
+          "light": "#bec0c5"
+        },
+        {
+          "name": "--terminal-ansi-bright-black",
+          "dark": "#4e5157",
+          "light": "#6c707e"
+        },
+        {
+          "name": "--terminal-ansi-bright-red",
+          "dark": "#ff6b7a",
+          "light": "#ff5462"
+        },
+        {
+          "name": "--terminal-ansi-bright-green",
+          "dark": "#67ff59",
+          "light": "#3dcc3d"
+        },
+        {
+          "name": "--terminal-ansi-bright-yellow",
+          "dark": "#ffec1a",
+          "light": "#d4bb00"
+        },
+        {
+          "name": "--terminal-ansi-bright-blue",
+          "dark": "#3399ff",
+          "light": "#009dff"
+        },
+        {
+          "name": "--terminal-ansi-bright-magenta",
+          "dark": "#d970ff",
+          "light": "#d659ff"
+        },
+        {
+          "name": "--terminal-ansi-bright-cyan",
+          "dark": "#40ffe9",
+          "light": "#31c4b3"
+        },
+        {
+          "name": "--terminal-ansi-bright-white",
+          "dark": "#ffffff",
+          "light": "#d2d4d9"
+        }
+      ]
+    },
+    {
+      "title": "shadows and window controls",
+      "scheme": false,
+      "tokens": [
+        {
+          "name": "--shadow-popup",
+          "dark": "0 6px 20px rgba(0, 0, 0, 0.45)",
+          "light": "0 6px 20px rgba(0, 0, 0, 0.12)"
+        },
+        {
+          "name": "--shadow-dialog",
+          "dark": "0 0 0 0.5px rgba(0, 0, 0, 0.6), 0 10px 24px rgba(0, 0, 0, 0.35), 0 24px 72px rgba(0, 0, 0, 0.45)",
+          "light": "0 0 0 0.5px rgba(0, 0, 0, 0.1), 0 10px 24px rgba(0, 0, 0, 0.1), 0 24px 72px rgba(0, 0, 0, 0.2)"
+        },
+        {
+          "name": "--traffic-close",
+          "dark": "#ff5f57",
+          "light": "#ff5f57"
+        },
+        {
+          "name": "--traffic-close-border",
+          "dark": "#e0443e",
+          "light": "#e0443e"
+        },
+        {
+          "name": "--traffic-close-pressed",
+          "dark": "#bf4942",
+          "light": "#bf4942"
+        },
+        {
+          "name": "--traffic-glyph",
+          "dark": "#4d0000",
+          "light": "#4d0000"
+        },
+        {
+          "name": "--traffic-off",
+          "dark": "#4b4c4f",
+          "light": "#dddddd"
+        },
+        {
+          "name": "--traffic-off-border",
+          "dark": "#404144",
+          "light": "#c8c8c8"
+        }
+      ]
+    },
+    {
+      "title": "additive",
+      "scheme": false,
+      "tokens": [
+        {
+          "name": "--bg-stripe-tooltip",
+          "dark": "var(--bg-tooltip)",
+          "light": "#27282e"
+        },
+        {
+          "name": "--fg-stripe-tooltip",
+          "dark": "var(--fg-tooltip)",
+          "light": "#ffffff"
+        },
+        {
+          "name": "--border-stripe-tooltip",
+          "dark": "var(--border-tooltip)",
+          "light": "#383a42"
+        },
+        {
+          "name": "--shadow-stripe-tooltip",
+          "dark": "var(--shadow-tooltip)",
+          "light": "0 2px 8px rgba(0, 0, 0, 0.24)"
+        },
+        {
+          "name": "--bg-tooltip",
+          "dark": "#33353b",
+          "light": "#ffffff"
+        },
+        {
+          "name": "--fg-tooltip",
+          "dark": "#d1d3d9",
+          "light": "#000000"
+        },
+        {
+          "name": "--border-tooltip",
+          "dark": "#33353b",
+          "light": "#d1d3d9"
+        },
+        {
+          "name": "--bg-control",
+          "dark": "#26282c",
+          "light": "#ffffff"
+        },
+        {
+          "name": "--bg-control-hover",
+          "dark": "#33353b",
+          "light": "#f7f8f9"
+        },
+        {
+          "name": "--bg-active",
+          "dark": "#40434a",
+          "light": "#dddfe4"
+        },
+        {
+          "name": "--bg-scrim",
+          "dark": "rgba(0, 0, 0, 0.45)",
+          "light": "rgba(0, 0, 0, 0.16)"
+        },
+        {
+          "name": "--fg-on-accent",
+          "dark": "#ffffff",
+          "light": "#ffffff"
+        },
+        {
+          "name": "--shadow-tooltip",
+          "dark": "0 4px 12px rgba(0, 0, 0, 0.4)",
+          "light": "0 4px 12px rgba(0, 0, 0, 0.12)"
+        },
+        {
+          "name": "--shadow-balloon",
+          "dark": "0 8px 24px rgba(0, 0, 0, 0.45)",
+          "light": "0 8px 24px rgba(0, 0, 0, 0.14)"
+        }
+      ]
+    },
+    {
+      "title": "Islands contract",
+      "scheme": false,
+      "tokens": [
+        {
+          "name": "--bg-frame",
+          "dark": "#26282c",
+          "light": "#e9eaee"
+        },
+        {
+          "name": "--bg-island",
+          "dark": "#191a1c",
+          "light": "#ffffff"
+        },
+        {
+          "name": "--bg-stripe-hover",
+          "dark": "#ffffff17",
+          "light": "#00000012"
+        },
+        {
+          "name": "--bg-stripe-selected",
+          "dark": "#ffffff29",
+          "light": "#00000020"
+        },
+        {
+          "name": "--fg-stripe-selected-active",
+          "dark": "#ffffff",
+          "light": "#ffffff"
+        },
+        {
+          "name": "--fg-stripe-label",
+          "dark": "#9fa2a8",
+          "light": "#5f6269"
+        },
+        {
+          "name": "--bg-tab-selected",
+          "dark": "#233558",
+          "light": "#e3ebfe"
+        },
+        {
+          "name": "--border-tab-selected",
+          "dark": "#2e4d89",
+          "light": "#a7c5ff"
+        },
+        {
+          "name": "--bg-tab-selected-inactive",
+          "dark": "#26282c",
+          "light": "#e9eaee"
+        },
+        {
+          "name": "--border-tab-selected-inactive",
+          "dark": "#40434a",
+          "light": "#d1d3d9"
+        },
+        {
+          "name": "--bg-tab-hover",
+          "dark": "#ffffff17",
+          "light": "#00000012"
+        },
+        {
+          "name": "--border-editor-tabs",
+          "dark": "#26282c",
+          "light": "#e9eaee"
+        },
+        {
+          "name": "--bg-tree-selected",
+          "dark": "#2a4371",
+          "light": "#d0dffe"
+        },
+        {
+          "name": "--bg-tree-selected-inactive",
+          "dark": "#33353b",
+          "light": "#e9eaee"
+        },
+        {
+          "name": "--bg-tree-hover",
+          "dark": "#ffffff10",
+          "light": "#00000008"
+        },
+        {
+          "name": "--bg-toolbar-hover",
+          "dark": "#ffffff17",
+          "light": "#00000012"
+        },
+        {
+          "name": "--bg-toolbar-pressed",
+          "dark": "#ffffff29",
+          "light": "#00000020"
+        },
+        {
+          "name": "--bg-toolbar-selected",
+          "dark": "#2e4d89",
+          "light": "#d0dffe"
+        },
+        {
+          "name": "--bg-toolbar-selected-hover",
+          "dark": "#2f5eb9",
+          "light": "#bdd3ff"
+        },
+        {
+          "name": "--bg-button-primary-hover",
+          "dark": "var(--accent-hover)",
+          "light": "var(--accent-hover)"
+        },
+        {
+          "name": "--fg-button-primary",
+          "dark": "#ffffff",
+          "light": "#ffffff"
+        },
+        {
+          "name": "--bg-button",
+          "dark": "transparent",
+          "light": "#ffffff"
+        },
+        {
+          "name": "--border-button",
+          "dark": "#40434a",
+          "light": "#d1d3d9"
+        },
+        {
+          "name": "--bg-field",
+          "dark": "#191a1c",
+          "light": "#ffffff"
+        },
+        {
+          "name": "--bg-checkbox",
+          "dark": "#191a1c",
+          "light": "#ffffff"
+        },
+        {
+          "name": "--border-checkbox",
+          "dark": "#5f6269",
+          "light": "#a8adbd"
+        },
+        {
+          "name": "--bg-toggle-on",
+          "dark": "#338555",
+          "light": "#4e9d6c"
+        },
+        {
+          "name": "--fg-toggle-on",
+          "dark": "#ffffff",
+          "light": "#ffffff"
+        },
+        {
+          "name": "--bg-toggle-off",
+          "dark": "#191a1c",
+          "light": "#f7f8f9"
+        },
+        {
+          "name": "--fg-toggle-off",
+          "dark": "#73767c",
+          "light": "#73767c"
+        },
+        {
+          "name": "--border-toggle",
+          "dark": "#5f6269",
+          "light": "#c3c5cb"
+        },
+        {
+          "name": "--bg-toggle-knob",
+          "dark": "#5f6269",
+          "light": "#c3c5cb"
+        },
+        {
+          "name": "--focus-ring-soft",
+          "dark": "#3d6185",
+          "light": "#97c3f3"
+        },
+        {
+          "name": "--scrollbar-thumb",
+          "dark": "#ffffff33",
+          "light": "#00000033"
+        },
+        {
+          "name": "--scrollbar-thumb-hover",
+          "dark": "#ffffff59",
+          "light": "#00000080"
+        },
+        {
+          "name": "--bg-search-match",
+          "dark": "#ba9752",
+          "light": "#fee6b1"
+        },
+        {
+          "name": "--bg-search-match-current",
+          "dark": "#f2c55c",
+          "light": "#fcd47e"
+        },
+        {
+          "name": "--fg-search-match",
+          "dark": "#191a1c",
+          "light": "#000000"
+        },
+        {
+          "name": "--bg-list-match",
+          "dark": "#ba9752",
+          "light": "#fee6b1"
+        },
+        {
+          "name": "--fg-list-match",
+          "dark": "#191a1c",
+          "light": "#000000"
+        },
+        {
+          "name": "--bg-dialog",
+          "dark": "#191a1c",
+          "light": "#f7f8f9"
+        },
+        {
+          "name": "--bg-message-dialog",
+          "dark": "var(--bg-popup)",
+          "light": "var(--bg-dialog)"
+        },
+        {
+          "name": "--bg-message-dialog-primary",
+          "dark": "#3871e1",
+          "light": "#3871e1"
+        },
+        {
+          "name": "--bg-popup-inline",
+          "dark": "#26282c",
+          "light": "#f7f8f9"
+        },
+        {
+          "name": "--bg-popup-advertiser",
+          "dark": "#26282c",
+          "light": "#f7f8f9"
+        },
+        {
+          "name": "--bg-feedback-info",
+          "dark": "#233558",
+          "light": "#f7f8ff"
+        },
+        {
+          "name": "--border-feedback-info",
+          "dark": "#2e4d89",
+          "light": "#bdd3ff"
+        },
+        {
+          "name": "--bg-feedback-error",
+          "dark": "#56272b",
+          "light": "#fff6f5"
+        },
+        {
+          "name": "--border-feedback-error",
+          "dark": "#80383e",
+          "light": "#ffc4c5"
+        },
+        {
+          "name": "--bg-feedback-warning",
+          "dark": "#44321d",
+          "light": "#fff6e9"
+        },
+        {
+          "name": "--border-feedback-warning",
+          "dark": "#694820",
+          "light": "#f4cd9a"
+        },
+        {
+          "name": "--bg-feedback-success",
+          "dark": "#203b2a",
+          "light": "#f5faf3"
+        },
+        {
+          "name": "--border-feedback-success",
+          "dark": "#29583c",
+          "light": "#bbdbc2"
+        },
+        {
+          "name": "--bg-counter",
+          "dark": "#73767c",
+          "light": "#8b8e94"
+        },
+        {
+          "name": "--fg-counter",
+          "dark": "#000000",
+          "light": "#ffffff"
+        },
+        {
+          "name": "--bg-progress-track",
+          "dark": "#40434a",
+          "light": "#dddfe4"
+        }
+      ]
+    }
+  ],
+  "ui": [
+    "--bg-app",
+    "--bg-elev",
+    "--bg-popup",
+    "--bg-floating-toolbar",
+    "--bg-hover",
+    "--bg-selected",
+    "--bg-selected-strong",
+    "--bg-current-line",
+    "--bg-grid-row-hover",
+    "--bg-injected-fragment",
+    "--bg-debug-line",
+    "--bg-backdrop",
+    "--bg-input",
+    "--border",
+    "--border-popup",
+    "--border-strong",
+    "--border-window",
+    "--border-island",
+    "--control-off",
+    "--fg-strong",
+    "--fg-emphasis",
+    "--fg",
+    "--fg-secondary",
+    "--fg-muted",
+    "--fg-subtle",
+    "--fg-faint",
+    "--fg-gutter",
+    "--fg-icon",
+    "--accent",
+    "--link",
+    "--link-hover",
+    "--chart-series",
+    "--chart-series-secondary",
+    "--db-heatmap-low",
+    "--db-heatmap-high",
+    "--danger",
+    "--warning",
+    "--success",
+    "--db-connected",
+    "--db-connected-ring",
+    "--info",
+    "--vcs-modified",
+    "--vcs-added",
+    "--vcs-log-ref-remote",
+    "--vcs-deleted",
+    "--vcs-untracked",
+    "--vcs-ignored",
+    "--vcs-conflict",
+    "--gutter-modified",
+    "--gutter-added",
+    "--gutter-deleted",
+    "--diff-modified",
+    "--diff-inserted",
+    "--diff-deleted",
+    "--diff-conflict",
+    "--diff-modified-stripe",
+    "--diff-inserted-stripe",
+    "--diff-deleted-stripe",
+    "--diff-conflict-stripe",
+    "--diff-separator-wave",
+    "--bg-log-current-branch",
+    "--repo-color-1",
+    "--repo-color-2",
+    "--repo-color-3",
+    "--repo-color-4",
+    "--repo-color-5",
+    "--repo-color-6",
+    "--repo-color-7",
+    "--repo-color-8",
+    "--repo-color-9",
+    "--repo-color-10",
+    "--repo-color-11",
+    "--repo-color-12",
+    "--repo-color-13",
+    "--repo-color-14",
+    "--shadow-popup",
+    "--shadow-dialog",
+    "--traffic-close",
+    "--traffic-close-border",
+    "--traffic-close-pressed",
+    "--traffic-glyph",
+    "--traffic-off",
+    "--traffic-off-border",
+    "--bg-stripe-tooltip",
+    "--fg-stripe-tooltip",
+    "--border-stripe-tooltip",
+    "--shadow-stripe-tooltip",
+    "--bg-tooltip",
+    "--fg-tooltip",
+    "--border-tooltip",
+    "--bg-control",
+    "--bg-control-hover",
+    "--bg-active",
+    "--bg-scrim",
+    "--fg-on-accent",
+    "--shadow-tooltip",
+    "--shadow-balloon",
+    "--bg-frame",
+    "--bg-island",
+    "--bg-stripe-hover",
+    "--bg-stripe-selected",
+    "--fg-stripe-selected-active",
+    "--fg-stripe-label",
+    "--bg-tab-selected",
+    "--border-tab-selected",
+    "--bg-tab-selected-inactive",
+    "--border-tab-selected-inactive",
+    "--bg-tab-hover",
+    "--border-editor-tabs",
+    "--bg-tree-selected",
+    "--bg-tree-selected-inactive",
+    "--bg-tree-hover",
+    "--bg-toolbar-hover",
+    "--bg-toolbar-pressed",
+    "--bg-toolbar-selected",
+    "--bg-toolbar-selected-hover",
+    "--bg-button-primary-hover",
+    "--fg-button-primary",
+    "--bg-button",
+    "--border-button",
+    "--bg-field",
+    "--bg-checkbox",
+    "--border-checkbox",
+    "--bg-toggle-on",
+    "--fg-toggle-on",
+    "--bg-toggle-off",
+    "--fg-toggle-off",
+    "--border-toggle",
+    "--bg-toggle-knob",
+    "--focus-ring-soft",
+    "--scrollbar-thumb",
+    "--scrollbar-thumb-hover",
+    "--bg-search-match",
+    "--bg-search-match-current",
+    "--fg-search-match",
+    "--bg-list-match",
+    "--fg-list-match",
+    "--bg-dialog",
+    "--bg-message-dialog",
+    "--bg-message-dialog-primary",
+    "--bg-popup-inline",
+    "--bg-popup-advertiser",
+    "--bg-feedback-info",
+    "--border-feedback-info",
+    "--bg-feedback-error",
+    "--border-feedback-error",
+    "--bg-feedback-warning",
+    "--border-feedback-warning",
+    "--bg-feedback-success",
+    "--border-feedback-success",
+    "--bg-counter",
+    "--fg-counter",
+    "--bg-progress-track"
+  ],
+  "scheme": [
+    "--syn-keyword",
+    "--syn-string",
+    "--syn-type",
+    "--syn-function",
+    "--syn-function-call",
+    "--syn-shell-command",
+    "--syn-comment",
+    "--syn-comment-style",
+    "--syn-doc-comment",
+    "--syn-doc-comment-tag",
+    "--syn-doc-comment-tag-effect",
+    "--syn-doc-comment-tag-value",
+    "--syn-doc-markup",
+    "--syn-doc-markup-bg",
+    "--syn-docstring",
+    "--syn-annotation",
+    "--syn-decorator",
+    "--syn-number",
+    "--syn-punct",
+    "--syn-variable",
+    "--syn-global",
+    "--syn-namespace",
+    "--syn-go-package",
+    "--syn-go-type",
+    "--syn-go-call",
+    "--syn-param",
+    "--syn-property",
+    "--syn-constant",
+    "--syn-python-local-variable",
+    "--syn-python-global-variable",
+    "--syn-python-instance-attribute",
+    "--syn-python-class-attribute",
+    "--syn-python-constant",
+    "--syn-python-property",
+    "--syn-python-type-parameter",
+    "--syn-java-type-parameter",
+    "--syn-scala-class",
+    "--syn-scala-trait",
+    "--syn-scala-object",
+    "--syn-scala-enum",
+    "--syn-scala-enum-entry",
+    "--syn-scala-type-alias",
+    "--syn-scala-type-parameter",
+    "--syn-scala-val",
+    "--syn-scala-var",
+    "--syn-scala-local-variable",
+    "--syn-scala-pattern-variable",
+    "--syn-scala-implicit-parameter",
+    "--syn-scala-doc-comment-tag",
+    "--syn-python-parentheses",
+    "--syn-python-brackets",
+    "--syn-python-braces",
+    "--syn-python-nested-function",
+    "--syn-python-method-call",
+    "--syn-python-annotation",
+    "--syn-python-format",
+    "--syn-python-builtin",
+    "--syn-python-predefined-definition",
+    "--syn-python-predefined-usage",
+    "--syn-python-fstring",
+    "--syn-python-bytes",
+    "--syn-python-docstring-tag",
+    "--syn-python-docstring-tag-effect",
+    "--syn-python-docstring-keyword",
+    "--syn-php-variable",
+    "--syn-php-function-call",
+    "--syn-builtin",
+    "--syn-self",
+    "--syn-keyword-arg",
+    "--syn-predefined",
+    "--syn-escape",
+    "--syn-regexp",
+    "--syn-tag",
+    "--syn-custom-tag",
+    "--syn-attribute",
+    "--syn-todo",
+    "--syn-link",
+    "--syn-markup-heading",
+    "--syn-markup-code",
+    "--syn-invalid",
+    "--syn-inline-value",
+    "--syn-rainbow-1",
+    "--syn-rainbow-2",
+    "--syn-rainbow-3",
+    "--syn-rainbow-4",
+    "--syn-rainbow-5",
+    "--syn-bracket-1",
+    "--syn-bracket-2",
+    "--syn-bracket-3",
+    "--syn-bracket-4",
+    "--syn-bracket-5",
+    "--fg-editor",
+    "--caret",
+    "--fg-line-number",
+    "--fg-line-number-current",
+    "--border-gutter",
+    "--border-indent-guide",
+    "--border-indent-guide-active",
+    "--border-right-margin",
+    "--border-doc-comment-guide",
+    "--bg-editor-selection",
+    "--bg-editor-selection-inactive",
+    "--fg-editor-selection",
+    "--bg-text-search-result",
+    "--bg-text-search-result-current",
+    "--bg-search-result",
+    "--bg-matched-brace",
+    "--matched-brace-weight",
+    "--bg-matched-tag",
+    "--bg-fold-placeholder",
+    "--fg-fold-placeholder",
+    "--fg-fold-marker",
+    "--fg-whitespace",
+    "--fg-unused",
+    "--wave-typo",
+    "--fg-deprecated",
+    "--bg-identifier-under-caret",
+    "--bg-identifier-under-caret-write",
+    "--identifier-under-caret-stripe",
+    "--identifier-under-caret-write-stripe",
+    "--fg-identifier-under-caret",
+    "--fg-identifier-under-caret-write",
+    "--fg-inlay",
+    "--bg-inlay",
+    "--wave-error",
+    "--wave-warning",
+    "--editor-error-decoration",
+    "--editor-warning-decoration",
+    "--editor-warning-background",
+    "--bg-breakpoint-line",
+    "--fg-completion-match",
+    "--bg-editor-inline",
+    "--bg-editor-banner",
+    "--fg-weak-warning",
+    "--fg-bulb",
+    "--ansi-black",
+    "--ansi-red",
+    "--ansi-green",
+    "--ansi-yellow",
+    "--ansi-blue",
+    "--ansi-magenta",
+    "--ansi-cyan",
+    "--ansi-white",
+    "--ansi-bright-black",
+    "--ansi-bright-red",
+    "--ansi-bright-green",
+    "--ansi-bright-yellow",
+    "--ansi-bright-blue",
+    "--ansi-bright-magenta",
+    "--ansi-bright-cyan",
+    "--ansi-bright-white",
+    "--terminal-ansi-black",
+    "--terminal-ansi-red",
+    "--terminal-ansi-green",
+    "--terminal-ansi-yellow",
+    "--terminal-ansi-blue",
+    "--terminal-ansi-magenta",
+    "--terminal-ansi-cyan",
+    "--terminal-ansi-white",
+    "--terminal-ansi-bright-black",
+    "--terminal-ansi-bright-red",
+    "--terminal-ansi-bright-green",
+    "--terminal-ansi-bright-yellow",
+    "--terminal-ansi-bright-blue",
+    "--terminal-ansi-bright-magenta",
+    "--terminal-ansi-bright-cyan",
+    "--terminal-ansi-bright-white"
+  ]
+}

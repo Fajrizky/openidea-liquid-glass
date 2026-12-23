@@ -1,0 +1,55 @@
+== openidea-plugin 0.1.62 (plugin API 1.25.0), official Linux x86_64 release binary via Docker (linux/amd64 emulation)
+== date: 2026-12-23T13:56:53Z
+
+== command: openidea-plugin check /work/lg-stage  (plugin folder: manifest, icons, themes, images, README, LICENSE)
+fajrizky.liquid-glass 1.0.0 — Liquid Glass
+  code: none (contributions only)
+  categories: themes
+  contributes 2 × themes
+ok
+
+== command: openidea-plugin pack /work/lg-stage --key /keys/fajrizky.key --publisher fajrizky --out /work/lg-out/fajrizky.liquid-glass-1.0.0.oiplugin
+fajrizky.liquid-glass 1.0.0 — Liquid Glass
+  code: none (contributions only)
+  categories: themes
+  contributes 2 × themes
+ok
+-> /work/lg-out/fajrizky.liquid-glass-1.0.0.oiplugin (399.6 KiB, signed by fajrizky)
+
+== command: openidea-plugin check /work/lg-out/fajrizky.liquid-glass-1.0.0.oiplugin
+fajrizky.liquid-glass 1.0.0 — Liquid Glass
+  code: none (contributions only)
+  categories: themes
+  contributes 2 × themes
+ok
+
+== archive contents
+Archive:  fajrizky.liquid-glass-1.0.0.oiplugin
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+     1062  01-01-1980 00:00   LICENSE
+     8126  01-01-1980 00:00   README.md
+      947  01-01-1980 00:00   icon-dark.svg
+      951  01-01-1980 00:00   icon.svg
+   283585  01-01-1980 00:00   images/wallpaper-dark.png
+   110980  01-01-1980 00:00   images/wallpaper-light.png
+     1133  01-01-1980 00:00   plugin.toml
+     6895  01-01-1980 00:00   themes/liquid-glass-dark.scheme.json
+     6499  01-01-1980 00:00   themes/liquid-glass-dark.theme.json
+     6899  01-01-1980 00:00   themes/liquid-glass-light.scheme.json
+     6521  01-01-1980 00:00   themes/liquid-glass-light.theme.json
+      193  01-01-1980 00:00   SIGNATURE.json
+---------                     -------
+   433791                     12 files
+
+== signature smoke test: openidea-plugin index /work/lg-idx --publisher fajrizky --name Fajri --key /keys/fajrizky.key
+  fajrizky.liquid-glass 1.0.0 (plugin API ^1.24)
+-> /work/lg-idx/index.json (1 plugins)
+-- re-verify against the recorded publisher key (no --key):
+  fajrizky.liquid-glass 1.0.0 (plugin API ^1.24)
+-> /work/lg-idx/index.json (1 plugins)
+index publishers: [('fajrizky', 'Fajri', 1)]
+index plugins: [('fajrizky.liquid-glass', '1.0.0', 'fajrizky', 'https://github.com/Fajrizky/openidea-liquid-glass/releases/download/v1.0.0/fajrizky.liquid-glass-1.0.0.oiplugin')]
+
+== sha256
+896a6b9b2f7de41645f19d97ce4f52e5282498e269d9a44daf9656e355e51569  /private/var/folders/lm/jd9p0ry91l90lcxy1rv9fnqh0000gp/T/opencode/lg-out/fajrizky.liquid-glass-1.0.0.oiplugin
