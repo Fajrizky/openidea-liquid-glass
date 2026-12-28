@@ -2,12 +2,13 @@
 # Two complete 320-token themes with original wallpapers and glass defaults.
 id = "fajrizky.liquid-glass"
 name = "Liquid Glass"
-version = "1.0.0"
+version = "1.0.1"
 description = "Two frosted-glass themes inspired by macOS: Liquid Glass Dark and Liquid Glass Light. Complete 320-token palettes (153 UI + 167 editor scheme/ANSI), original abstract wallpapers and measured glass defaults (API 1.24+)."
 authors = ["Fajri"]
 license = "MIT"
 homepage = "https://github.com/Fajrizky/openidea-liquid-glass"
 change-notes = """
+1.0.1 — updated plugin icons (simplified SVG).
 1.0.0 — first release: Liquid Glass Dark and Liquid Glass Light, each with all 153 UI tokens and 167 editor scheme tokens, an original generative wallpaper and tuned glass defaults (blur, saturation, solidity).
 """
 categories = ["themes"]

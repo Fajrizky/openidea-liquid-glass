@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-23T13:56:45+00:00",
+  "generated": "2026-12-28T15:58:25+00:00",
   "plugin": {
     "id": "fajrizky.liquid-glass",
     "name": "Liquid Glass",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "engines": "^1.24",
     "categories": [
       "themes"
@@ -120,7 +120,7 @@
     {
       "id": "package.files",
       "ok": true,
-      "detail": "15 files: .gitignore, LICENSE, README.md, icon-dark.svg, icon.svg, images/wallpaper-dark.png, images/wallpaper-light.png, plugin.toml, reference/openidea-tokens.json, scripts/make-wallpapers.py, scripts/verify.py, themes/liquid-glass-dark.scheme.json, themes/liquid-glass-dark.theme.json, themes/liquid-glass-light.scheme.json, themes/liquid-glass-light.theme.json"
+      "detail": "16 files: .gitignore, LICENSE, README.md, artifacts/fajrizky.liquid-glass-1.0.0.oiplugin, icon-dark.svg, icon.svg, images/wallpaper-dark.png, images/wallpaper-light.png, plugin.toml, reference/openidea-tokens.json, scripts/make-wallpapers.py, scripts/verify.py, themes/liquid-glass-dark.scheme.json, themes/liquid-glass-dark.theme.json, themes/liquid-glass-light.scheme.json, themes/liquid-glass-light.theme.json"
     }
   ],
   "themes": [
@@ -219,7 +219,7 @@
         "minLuminance": 0.0372,
         "maxLuminance": 0.1244,
         "meanLuminance": 0.0806,
-        "method": "PIL+numpy (exact)"
+        "method": "stdlib PNG sample 1/8 (Pillow/numpy not installed)"
       },
       "plain": [
         {
@@ -347,7 +347,7 @@
           [
             242.7,
             245.4,
-            251.3
+            251.4
           ],
           [
             243.9,
@@ -359,7 +359,7 @@
           [
             244.7,
             246.5,
-            251.4
+            251.5
           ],
           [
             246.7,
@@ -424,10 +424,10 @@
         "bytes": 110980,
         "width": 2560,
         "height": 1600,
-        "minLuminance": 0.7028,
+        "minLuminance": 0.7034,
         "maxLuminance": 0.7915,
-        "meanLuminance": 0.7488,
-        "method": "PIL+numpy (exact)"
+        "meanLuminance": 0.7487,
+        "method": "stdlib PNG sample 1/8 (Pillow/numpy not installed)"
       },
       "plain": [
         {
@@ -520,7 +520,7 @@
           },
           {
             "group": "syntax main on ui fallback",
-            "min": 5.11,
+            "min": 5.12,
             "worst_fg": "--syn-type",
             "threshold": 4.5
           },
