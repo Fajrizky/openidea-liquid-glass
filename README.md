@@ -18,9 +18,9 @@ two PNGs.
 Requires OpenIDEA with plugin API **1.24+** for the glass and background-image
 fields (OpenIDEA 0.1.62 ships API 1.25).
 
-- **Package file:** [GitHub Release v1.0.1](https://github.com/Fajrizky/openidea-liquid-glass/releases/download/v1.0.1/fajrizky.liquid-glass-1.0.1.oiplugin)
+- **Package file:** [GitHub Release v1.0.2](https://github.com/Fajrizky/openidea-liquid-glass/releases/download/v1.0.2/fajrizky.liquid-glass-1.0.2.oiplugin)
   (signed by publisher `fajrizky`), or a local build at
-  `artifacts/fajrizky.liquid-glass-1.0.1.oiplugin` — install with Settings ›
+  `artifacts/fajrizky.liquid-glass-1.0.2.oiplugin` — install with Settings ›
   Plugins › gear › *Install Plugin from Package File…*.
 - **Folder:** Settings › Plugins › gear › *Install Plugin from Disk…* → this
   directory.

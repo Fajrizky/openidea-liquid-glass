@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-28T15:58:25+00:00",
+  "generated": "2026-12-29T00:16:49+00:00",
   "plugin": {
     "id": "fajrizky.liquid-glass",
     "name": "Liquid Glass",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "engines": "^1.24",
     "categories": [
       "themes"
@@ -120,7 +120,7 @@
     {
       "id": "package.files",
       "ok": true,
-      "detail": "16 files: .gitignore, LICENSE, README.md, artifacts/fajrizky.liquid-glass-1.0.0.oiplugin, icon-dark.svg, icon.svg, images/wallpaper-dark.png, images/wallpaper-light.png, plugin.toml, reference/openidea-tokens.json, scripts/make-wallpapers.py, scripts/verify.py, themes/liquid-glass-dark.scheme.json, themes/liquid-glass-dark.theme.json, themes/liquid-glass-light.scheme.json, themes/liquid-glass-light.theme.json"
+      "detail": "17 files: .gitignore, LICENSE, README.md, artifacts/fajrizky.liquid-glass-1.0.0.oiplugin, artifacts/fajrizky.liquid-glass-1.0.1.oiplugin, icon-dark.svg, icon.svg, images/wallpaper-dark.png, images/wallpaper-light.png, plugin.toml, reference/openidea-tokens.json, scripts/make-wallpapers.py, scripts/verify.py, themes/liquid-glass-dark.scheme.json, themes/liquid-glass-dark.theme.json, themes/liquid-glass-light.scheme.json, themes/liquid-glass-light.theme.json"
     }
   ],
   "themes": [
